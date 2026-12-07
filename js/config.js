@@ -6,9 +6,10 @@
 
 export const CONFIG = {
   sheet: {
-    products: '', // e.g. 'https://docs.google.com/spreadsheets/d/e/2PACX-.../pub?gid=0&single=true&output=csv'
-    variants: '',
-    settings: '',
+    // "Fancyman Collections – Website Products" (Products, Variants and Settings tabs, published as CSV)
+    products: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vQvQeZnDEaPIBOkpJkua-Qr9kHiP-8zjqOfMpSr_jcPLjEWdmMoIJyM1o8Uw8Tx3_ibWdBKCMFcJw6w/pub?gid=1&single=true&output=csv',
+    variants: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vQvQeZnDEaPIBOkpJkua-Qr9kHiP-8zjqOfMpSr_jcPLjEWdmMoIJyM1o8Uw8Tx3_ibWdBKCMFcJw6w/pub?gid=2&single=true&output=csv',
+    settings: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vQvQeZnDEaPIBOkpJkua-Qr9kHiP-8zjqOfMpSr_jcPLjEWdmMoIJyM1o8Uw8Tx3_ibWdBKCMFcJw6w/pub?gid=3&single=true&output=csv',
   },
 
   // Used when the sheet cannot be reached and nothing has been saved in the browser yet.
