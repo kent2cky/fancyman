@@ -19,7 +19,8 @@ HTML, CSS and JavaScript that reads the published sheet in the visitor's browser
 | `sheet/fancyman-products-template.xlsx` | The Google Sheet template, with the current products filled in |
 | `img/logo.svg` | Stand-in logo: replace with the real one, keeping the file name |
 | `tests/` | Tests for the sheet reading (`npm test`) |
-| `_headers` | Security headers for Cloudflare Pages or Netlify |
+| `_headers` | Security headers for Cloudflare Pages or Netlify (GitHub Pages uses the `<meta>` policy in `index.html`) |
+| `.github/workflows/pages.yml` | Tests, then publishes to GitHub Pages on every push to `main` |
 
 ## Run it on your computer
 
@@ -46,12 +47,13 @@ photos (Google Drive share links work) and video links.
 
 ## Put it online (free)
 
-Any static host works. Recommended: **Cloudflare Pages** or **Netlify**, both free and both able to deploy from a private repository:
+**GitHub Pages (set up):** `.github/workflows/pages.yml` runs the tests and publishes the site on every push to `main`.
+It needs one setting, once: **Settings → Pages → Build and deployment → Source: GitHub Actions**. The site is then at
+https://kent2cky.github.io/fancyman/ (add a custom domain under Settings → Pages). GitHub Pages cannot send custom headers,
+so the security policy is a `<meta>` tag in `index.html`.
 
-- Connect the `fancyman` repository, leave the build command empty and set the output folder to `/` (the repository root).
-- Every push to `main` then updates the site. Add the client's domain in the host's dashboard.
-
-GitHub Pages also works, but on a free GitHub plan only for a public repository.
+**Cloudflare Pages or Netlify** also work (and can deploy from a private repository): connect the repository, leave the build
+command empty and set the output folder to `/`. They also apply `_headers`.
 
 ## Product videos
 
@@ -64,7 +66,7 @@ accepted; embed code pasted into the sheet is ignored. If a reel is made private
 
 - Everything from the sheet is escaped before it is put on the page, so text in the sheet cannot add code to the site.
 - Photo links must be `https://`; colours must be `#rrggbb`; video links must be Facebook links.
-- `_headers` sets a content security policy that only allows the site's own scripts, Google Fonts, images over https and
+- A content security policy (in `index.html`, and in `_headers` for hosts that read it) that only allows the site's own scripts, Google Fonts, images over https and
   Facebook's video player.
 - Bank details are shown only from the sheet's Settings tab. Check them carefully whenever they change.
 
