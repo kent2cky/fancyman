@@ -1,0 +1,15 @@
+product_id,colour,colour_code,photo,in_stock,sort
+crew-neck-tee-plain,Purple,#7B3FB5,,Yes,1
+crew-neck-tee-plain,Black,#1E1E1E,,Yes,2
+crew-neck-tee-plain,Sky blue,#8EC5E8,,Yes,3
+crew-neck-tee-plain,Orange,#F08A24,,Yes,4
+crew-neck-tee-printed,Black,#1E1E1E,,Yes,1
+crew-neck-tee-printed,Purple,#7B3FB5,,Yes,2
+crew-neck-tee-printed,Sky blue,#8EC5E8,,Yes,3
+crew-neck-tee-printed,White,#FFFFFF,,Yes,4
+polo-shirt,Sky blue,#8EC5E8,,Yes,1
+long-sleeve-shirt,White,#FFFFFF,,Yes,1
+chinos,Khaki,#C9A46A,,Yes,1
+jeans,Denim blue,#3B5B8C,,Yes,1
+shorts,Olive,#5E7D4E,,Yes,1
+joggers,Charcoal,#555049,,Yes,1

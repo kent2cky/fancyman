@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fancyman Collections – Wholesale Menswear, Onitsha</title>
+  <meta name="description" content="Wholesale menswear by the bundle from Main Market, Onitsha. Crew-neck tees, polos, shirts, trousers and more. Order on WhatsApp, pay by bank transfer.">
+  <meta name="theme-color" content="#141210">
+  <meta property="og:title" content="Fancyman Collections – Wholesale Menswear">
+  <meta property="og:description" content="Stock your shop by the bundle. Order on WhatsApp, pay by bank transfer.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#app">Skip to products</a>
+  <div class="announce" id="announce">WHOLESALE ONLY · MINIMUM ORDER 1 BUNDLE (10 PCS) · PAYMENT BY BANK TRANSFER</div>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="./" data-action="home" aria-label="Fancyman Collections home">
+        <img src="img/logo.svg" width="46" height="46" alt="">
+        <span class="brand-name">FANCYMAN <span>COLLECTIONS</span></span>
+      </a>
+      <div class="search">
+        <label for="search" class="visually-hidden">Search products</label>
+        <input id="search" type="search" placeholder="Search tees, polos, trousers…" autocomplete="off">
+      </div>
+      <nav class="nav" aria-label="Main">
+        <a href="./" data-action="home">Shop</a>
+        <a href="#how">How it works</a>
+        <a href="#visit">Visit us</a>
+      </nav>
+      <a class="btn btn-yellow" href="#order"><span>Order list (<span id="cart-count">0</span>)</span></a>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1">
+    <p class="loading wrap">Loading products…</p>
+    <noscript><p class="wrap">Please turn on JavaScript to see our products, or chat with us on WhatsApp: <a href="https://wa.me/2349025457166">0902 545 7166</a>.</p></noscript>
+  </main>
+
+  <section id="how" class="slats">
+    <div class="wrap section">
+      <h2 class="display">How wholesale ordering works</h2>
+      <ol class="steps" id="steps"></ol>
+    </div>
+  </section>
+
+  <section id="visit" class="dark">
+    <div class="wrap section visit-row">
+      <div class="visit-text">
+        <h2 class="display yellow">Visit our shop</h2>
+        <p class="visit-address" id="visit-address"></p>
+        <p class="muted" id="visit-hours"></p>
+      </div>
+      <div class="visit-card">
+        <p class="eyebrow">WHATSAPP</p>
+        <p class="visit-phone" id="visit-phone"></p>
+        <a class="btn btn-dark" id="visit-chat" href="#">Start a chat</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <span id="footer-name">© Fancyman Collections · Wholesale menswear, Onitsha</span>
+      <span>#wholesale #onitsha #menswear #fancymancollections</span>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,12 @@
+setting,value,notes
+business_name,Fancyman Collections,Shown in the header and on WhatsApp messages
+whatsapp_number,2349025457166,"Country code first, digits only (0902... becomes 234902...)"
+whatsapp_display,0902 545 7166,How the number is written on the page
+bank_name,,Bank for transfers
+account_number,,
+account_name,,
+address_line1,"Mount Olive Plaza, Shop M103/110",
+address_line2,"Main Market, Onitsha",
+opening_hours,,"For example: Mon–Sat, 8am–6pm"
+delivery_terms,,"For example: Delivery across Nigeria by arrangement, paid by the buyer"
+announcement,WHOLESALE ONLY · MINIMUM ORDER 1 BUNDLE (10 PCS) · PAYMENT BY BANK TRANSFER,The black strip at the top of every page

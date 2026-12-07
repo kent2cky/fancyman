@@ -1,0 +1,9 @@
+id,name,category,description,card_note,price,bulk_price,bulk_min,pieces,sizes,fabric,main_photo,video_url,status,featured,sort
+crew-neck-tee-plain,"Crew-neck tee, plain",T-shirts,"Everyday crew-neck tees in bold solid colours. Each bundle comes in mixed colours and sizes, ready for your shelves.","Solid colours, mixed sizes",51000,50000,,10,,,,https://www.facebook.com/reel/1166766152472608/,Live,Yes,1
+crew-neck-tee-printed,"Crew-neck tee, printed",T-shirts,"Crew-neck tees with graphic and logo prints. Each bundle comes in mixed prints, colours and sizes.","Graphic and logo prints",51000,50000,,10,,,,,Live,No,2
+polo-shirt,Polo shirt,Polos,,,,,,10,,,,,Live,No,3
+long-sleeve-shirt,Long-sleeve shirt,Shirts,,,,,,10,,,,,Live,No,4
+chinos,Chinos,Trousers,,,,,,10,,,,,Live,No,5
+jeans,Jeans,Trousers,,,,,,10,,,,,Live,No,6
+shorts,Shorts,Shorts,,,,,,10,,,,,Live,No,7
+joggers,Joggers,Joggers,,,,,,10,,,,,Live,No,8
